@@ -1,0 +1,137 @@
+/* Dark Gradient Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #f1f1f1;
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 25px;
+  color: white;
+  background: rgba(0,0,0,0.5);
+  border-bottom: 2px solid #00c6ff;
+}
+
+/* Sections */
+section {
+  background: rgba(20, 20, 20, 0.8);
+  margin: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* Carousel */
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-images img {
+  display: none;
+  width: 500px;
+  height: 300px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.5);
+}
+
+.carousel-images img.active {
+  display: block;
+}
+
+.prev, .next {
+  cursor: pointer;
+  font-size: 26px;
+  padding: 10px;
+  margin: 0 10px;
+  border: none;
+  background: #00c6ff;
+  color: black;
+  border-radius: 50%;
+}
+
+.prev:hover, .next:hover {
+  background: #009ac6;
+  color: white;
+}
+
+/* Quiz */
+#quiz {
+  margin: 15px 0;
+}
+
+#options button {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Colorful quiz option buttons */
+#options button:nth-child(1) { background: linear-gradient(90deg, #ff6a00, #ee0979); }
+#options button:nth-child(2) { background: linear-gradient(90deg, #36d1dc, #5b86e5); }
+#options button:nth-child(3) { background: linear-gradient(90deg, #11998e, #38ef7d); }
+
+#options button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+#score {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* API Section */
+#apiSection button {
+  padding: 12px 18px;
+  background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#apiSection button:hover {
+  background: linear-gradient(90deg, #cc0000, #ff3333);
+}
+
+#joke {
+  margin-top: 15px;
+  font-style: italic;
+  background: #1e1e1e;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  color: #aee1f9;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  color: #00c6ff;
+  padding: 15px;
+  margin-top: 30px;
+  font-weight: bold;
+}
